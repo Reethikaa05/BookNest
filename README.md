@@ -367,7 +367,7 @@ To use it:
 
 ---
 
-## 16. Live Demo / Submission Notes
+## 16. Live Demo 
 
 - **GitHub Repository**: [https://github.com/Reethikaa05/BookNest](https://github.com/Reethikaa05/BookNest)
 - **Live Frontend URL**: [https://booknest-dashboard.onrender.com/](https://booknest-dashboard.onrender.com/)
