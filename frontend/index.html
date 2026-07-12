@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EN2H · Sign in to Booking Platform</title>
+<link rel="stylesheet" href="css/style.css?v=2" />
+</head>
+<body>
+
+<div class="auth-shell">
+
+  <!-- Visual / brand side -->
+  <div class="auth-visual">
+    <div class="orbit-ring r1"><div class="orbit-dot"></div></div>
+    <div class="orbit-ring r2"></div>
+
+    <div class="auth-brand">
+      <svg class="logo-mark" viewBox="0 0 40 40" fill="none">
+        <rect width="40" height="40" rx="11" fill="url(#lg)"/>
+        <path d="M12 20.5L17.5 26L28 14" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+      </svg>
+      <span>EN2H Booking</span>
+    </div>
+
+    <div class="auth-pitch" style="position:relative;z-index:1;">
+      <span class="eyebrow">Booking Platform · Control Center</span>
+      <h1>Every service, every slot, every customer — in one live view.</h1>
+      <p>Monitor bookings as they land, manage your service catalogue, and keep your calendar conflict-free — all from a single real-time dashboard.</p>
+    </div>
+
+    <div class="auth-stats">
+      <div class="stat"><b class="mono">99.9%</b><span>Uptime target</span></div>
+      <div class="stat"><b class="mono">&lt;80ms</b><span>Avg. API response</span></div>
+      <div class="stat"><b class="mono">0</b><span>Double-bookings</span></div>
+    </div>
+  </div>
+
+  <!-- Form side -->
+  <div class="auth-form-wrap">
+    <div class="auth-card">
+      <h2 id="formTitle">Welcome back</h2>
+      <p class="sub" id="formSub">Sign in to manage services & bookings.</p>
+
+      <div class="tab-switch">
+        <button type="button" class="active" data-tab="login">Sign in</button>
+        <button type="button" data-tab="register">Create account</button>
+      </div>
+
+      <div class="auth-alert" id="authAlert"></div>
+
+      <!-- Login form -->
+      <form id="loginForm">
+        <div class="field">
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" type="email" placeholder="you@company.com" required />
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" placeholder="••••••••" required minlength="6" />
+        </div>
+        <button class="btn-primary" type="submit" id="loginBtn">Sign in</button>
+      </form>
+
+      <!-- Register form -->
+      <form id="registerForm" style="display:none;">
+        <div class="field">
+          <label for="regName">Full name</label>
+          <input id="regName" type="text" placeholder="Jane Doe" required minlength="2" />
+        </div>
+        <div class="field">
+          <label for="regEmail">Email</label>
+          <input id="regEmail" type="email" placeholder="you@company.com" required />
+        </div>
+        <div class="field">
+          <label for="regPassword">Password</label>
+          <input id="regPassword" type="password" placeholder="At least 6 characters" required minlength="6" />
+          <div class="hint">Used to sign in and manage your services.</div>
+        </div>
+        <button class="btn-primary" type="submit" id="registerBtn">Create account</button>
+      </form>
+
+      <div class="auth-demo">
+        Want to explore first? <button type="button" id="fillDemo">Use demo admin credentials</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="js/api.js?v=2"></script>
+<script src="js/auth.js?v=2"></script>
+</body>
+</html>
