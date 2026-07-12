@@ -369,7 +369,8 @@ To use it:
 
 ## 16. Live Demo / Submission Notes
 
-- **GitHub Repository**: _add link here_
-- **Live API URL**: _add link here (optional)_
-- **Swagger / Postman**: `/api/docs` once deployed, or import `postman/EN2H-Booking-Platform.postman_collection.json`
-- Demo credentials after seeding: `admin@en2h.com` / `Admin@123`
+- **GitHub Repository**: [https://github.com/Reethikaa05/BookNest](https://github.com/Reethikaa05/BookNest)
+- **Live Frontend URL**: [https://booknest-dashboard.onrender.com/](https://booknest-dashboard.onrender.com/)
+- **Live API Swagger Documentation**: [https://booknest-7gf0.onrender.com/api/docs](https://booknest-7gf0.onrender.com/api/docs)
+- **Postman Collection**: Located at `postman/EN2H-Booking-Platform.postman_collection.json`
+- **Demo Admin Credentials**: `admin@en2h.com` / `Admin@123`
