@@ -3,7 +3,7 @@
    ========================================================================== */
 const API = (() => {
   // Change this if your API runs on a different host/port.
-  const BASE_URL = window.localStorage.getItem('en2h_api_base') || 'http://localhost:3000/api/v1';
+  const BASE_URL = window.localStorage.getItem('en2h_api_base') || 'https://booknest-7gf0.onrender.com/api/v1';
 
   function token() {
     return window.localStorage.getItem('en2h_token');
