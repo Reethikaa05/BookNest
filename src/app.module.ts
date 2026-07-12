@@ -39,7 +39,7 @@ import { AppController } from './app.controller';
             entities: [User, Service, Booking],
             synchronize: config.get<string>('NODE_ENV') !== 'production',
             migrations: ['dist/database/migrations/*.js'],
-            migrationsRun: false,
+            migrationsRun: true,
             logging: false,
           };
         }
@@ -50,7 +50,7 @@ import { AppController } from './app.controller';
           entities: [User, Service, Booking],
           synchronize: config.get<string>('NODE_ENV') !== 'production',
           migrations: ['dist/database/migrations/*.js'],
-          migrationsRun: false,
+          migrationsRun: true,
           logging: false,
         };
       },
